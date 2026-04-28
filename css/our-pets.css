@@ -1,0 +1,122 @@
+*,
+::after,
+::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0px;
+    margin: 0px;
+    /*font-family: 'Montserrat';*/
+}
+
+/*блок с карточками*/
+.cards_animals {
+    min-height: 1342px;
+    background-color: #F6F6F6;
+}
+
+.title_animals {
+    width: 425px;
+    font-family: Merriweather;
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 130%;
+    color: #545454;
+    text-align: center;
+    margin: 0 auto;
+    padding: 80px 0px 37px 0px;
+}
+
+.container_card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 1350px;
+    transition: transform 0.6s ease-in-out;
+    gap: 90px;
+}
+
+.card {
+    width: 270px;
+    height: 460px;
+    background-color: #FAFAFA;
+    border-radius: 9px;
+}
+
+.name_cat,
+.name_dog {
+    width: 80px;
+    height: 24px;
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    margin: 0 auto;
+    color: #545454;
+    padding: 20px 0px;
+}
+
+.price {
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    margin: 0 auto;
+    color: #545454;
+    padding: 20px 0px;
+    text-align: center;
+}
+
+.button_card {
+    padding: 15px 35px;
+    margin: 0 auto;
+    width: 194px;
+    border: 2px solid #F1CDB3;
+    border-radius: 100px;
+    background-color: #FAFAFA;
+
+}
+
+.link_card{
+    align-items: center;
+    text-decoration: none;
+    font-family: 'Merriweather';
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 130%;
+    color: #292929;
+}
+
+.button_card:hover {
+    background-color: #F1CDB3;
+    cursor: pointer;
+}
+
+.button_animals {
+    width: 275px;
+    height: 52px;
+    background: #F1CDB3;
+    border-radius: 100px;
+    margin: 0 auto;
+    margin-top: 60px;
+    padding: 15px 45px;
+}
+
+.button_animals a {
+    width: 185px;
+    height: 22px;
+    font-family: 'Merriweather';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 130%;
+    color: #292929;
+    text-decoration: none;
+}

@@ -1,0 +1,73 @@
+*,
+::after,
+::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0px;
+    margin: 0px;
+    /*font-family: 'Montserrat';*/
+}
+
+/*footer*/
+footer {
+    background-image: url(../img/Footer.png);
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 350px;
+}
+
+.footer-block {
+    display: flex;
+    gap: 160px;
+    padding: 56px 0px 60px 360px;
+    height: 350px;
+}
+
+.footer_left {}
+
+.title_footer {
+    width: 299px;
+    font-family: 'Merriweather';
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 130%;
+    color: #FFFFFF;
+    padding-bottom: 41px;
+}
+
+.footer_flex {
+    display: flex;
+    gap: 20px;
+}
+
+.text_footer {
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 115%;
+    color: #F1CDB3;
+}
+
+.email_footer {
+    padding-bottom: 40px;
+}
+
+.footer_info p {
+    width: 250px;
+}
+
+.marker_footer p {
+    width: 250px;
+    padding-bottom: 23px;
+}
+
+.marker_footer img {
+    width: 22px;
+    height: 32px;
+}

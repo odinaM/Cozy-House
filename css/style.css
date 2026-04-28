@@ -1,0 +1,625 @@
+*,
+::after,
+::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0px;
+    margin: 0px;
+    /*font-family: 'Montserrat';*/
+}
+
+.header {
+    background-image: url(../img/bg_header.png);
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 908px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 27px 0px 0 0px;
+    max-width: 1500px;
+    margin: 0px auto;
+}
+
+.left_header h1{
+    font-family: Merriweather;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 110%;
+    color: #F1CDB3;
+    text-decoration: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+.left_header p {
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 16px;
+    color: #FFFFFF;
+    margin-top: 9px;
+}
+
+.right_header {
+    display: flex;
+    align-items: center;
+    margin-left: 200px;
+}
+
+.header_list {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+    padding-right: 113px;
+}
+
+.list_li {
+    font-family: Montserrat;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 160%;
+    color: #CDCDCD;
+    cursor: pointer;
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+}
+
+.list_li:hover {
+    border-bottom-color: #F1CDB3;
+    color: #FAFAFA;
+}
+
+.header_login {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.header_container {
+    margin-top: 370px;
+    margin-left: 479px;
+}
+
+.title_header{
+    font-family: Merriweather;
+    width: 331px;
+    font-weight: 400;
+    font-size: 44px;
+    line-height: 130%;
+    color: #FFFFFF;
+}
+
+.header_info {
+    width: 460px;
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 160%;
+    color: #CDCDCD;
+    padding: 22px 0px 42px 0px;
+}
+
+.header_button {
+    width: 215px;
+    align-items: center;
+    padding: 15px 45px;
+    background: #F1CDB3;
+    border-radius: 100px;
+    border: none;
+
+    font-family: 'Merriweather';
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 130%;
+    color: #292929;
+    cursor: pointer;
+}
+
+
+/*main*/
+.about_myself {
+    height: 588px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+.img_dog_main {
+    margin-right: 120px;
+}
+
+.title_about_myself {
+    width: 340px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 130%;
+    color: #545454;
+    font-family: 'Merriweather';
+}
+
+.info_one {
+    padding: 25px 0px;
+    width: 430px;
+}
+
+.info_two {
+    padding: 0px;
+    width: 430px;
+}
+
+.text_about {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 160%;
+    color: #4C4C4C;
+    font-family: 'Montserrat';
+}
+
+/*блок с карточками*/
+.cards_animals {
+    min-height: 877px;
+    background-color: #F6F6F6;
+}
+
+.title_animals {
+    width: 425px;
+    font-family: Merriweather;
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 130%;
+    color: #545454;
+    text-align: center;
+    margin: 0 auto;
+    padding: 80px 0px 37px 0px;
+}
+
+.card {
+    width: 270px;
+    height: 460px;
+    background-color: #FAFAFA;
+    border-radius: 9px;
+}
+
+.name_cat,
+.name_dog {
+    width: 80px;
+    height: 24px;
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    margin: 0 auto;
+    color: #545454;
+    padding: 20px 0px;
+}
+
+.price {
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    margin: 0 auto;
+    color: #545454;
+    padding: 20px 0px;
+    text-align: center;
+}
+
+.button_card {
+    margin: 0 auto;
+    align-items: center;
+    padding: 15px 45px;
+    width: 194px;
+    height: 52px;
+    border: 2px solid #F1CDB3;
+    border-radius: 100px;
+    background-color: #FAFAFA;
+    font-family: 'Merriweather';
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 130%;
+    color: #292929;
+}
+
+.button_card:hover {
+    background-color: #F1CDB3;
+    cursor: pointer;
+}
+
+.button_animals {
+    width: 275px;
+    height: 52px;
+    background: #F1CDB3;
+    border-radius: 100px;
+    margin: 0 auto;
+    margin-top: 60px;
+    padding: 15px 45px;
+}
+
+.button_animals a {
+    width: 185px;
+    height: 22px;
+    font-family: 'Merriweather';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 130%;
+    color: #292929;
+    text-decoration: none;
+}
+
+/*слайдер*/
+.slider-main-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.slider-window {
+    width: 1080px;
+    overflow: hidden;
+    /*Скрывает карточки, которые не влезли */
+    margin: 0 auto;
+}
+
+.container_card {
+    display: flex;
+    transition: transform 0.6s ease-in-out;
+    gap: 90px;
+}
+
+/* Стиль для кнопок-стрелок */
+.slider-btn {
+    font-size: 20px;
+    margin: 0;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: 2px solid #F1CDB3;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.slider-btn:hover {
+    background-color: #F1CDB3;
+}
+
+/*donation*/
+.donation_block {
+    background-color: #F6F6F6;
+}
+
+.donation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 462px;
+    gap: 45px;
+    margin: 0 auto;
+    width: 941px;
+    min-height: 333px;
+    padding-bottom: 73px;
+}
+
+.title_donation {
+    width: 290px;
+    font-family: 'Merriweather';
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 130%;
+    color: #545454;
+}
+
+.donation_text {
+    padding: 9px 0px 20px 0px;
+    width: 345px;
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 110%;
+    color: #545454;
+}
+
+.donation_card {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 10px;
+    width: 364px;
+    background: #F1CDB3;
+    border-radius: 9px;
+    margin-bottom: 20px;
+}
+
+.donation_card p {
+    width: 289px;
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 115%;
+    align-items: center;
+    color: #545454;
+    text-align: center;
+}
+
+.donation_info {
+    width: 317px;
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    align-items: center;
+    color: #B2B2B2;
+}
+
+/*footer*/
+footer {
+    background-image: url(../img/Footer.png);
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 350px;
+}
+
+.footer-block {
+    display: flex;
+    gap: 160px;
+    padding: 56px 0px 60px 360px;
+    height: 350px;
+}
+
+.footer_left {}
+
+.title_footer {
+    width: 299px;
+    font-family: 'Merriweather';
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 130%;
+    color: #FFFFFF;
+    padding-bottom: 41px;
+}
+
+.footer_flex {
+    display: flex;
+    gap: 20px;
+}
+
+.text_footer {
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 115%;
+    color: #F1CDB3;
+}
+
+.email_footer {
+    padding-bottom: 40px;
+}
+
+.footer_info p {
+    width: 250px;
+}
+
+.marker_footer p {
+    width: 250px;
+    padding-bottom: 23px;
+}
+
+.marker_footer img {
+    width: 22px;
+    height: 32px;
+}
+
+
+@media (max-width: 767px) {
+    html, body {
+        overflow-x: hidden;
+    }
+
+    /*Бургер-иконка */
+    .burger-menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 22px;
+        cursor: pointer;
+        z-index: 101;
+        margin-left: auto;
+    }
+
+    .burger-menu span {
+        display: block;
+        width: 100%;
+        height: 3px;
+        background-color: #F1CDB3;
+        transition: 0.3s;
+    }
+
+    /* Анимация бургера в крестик */
+    .burger-menu.open span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+    .burger-menu.open span:nth-child(2) { opacity: 0; }
+    .burger-menu.open span:nth-child(3) { transform: translateY(-10px) rotate(-45deg); }
+
+    /*Мобильное навигационное меню */
+    .right_header {
+        position: fixed;
+        top: 0;
+        right: -100%; 
+        width: 100%;
+        height: 100vh;
+        background-color: #292929;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: 0.5s ease-in-out;
+        z-index: 100;
+        margin-left: 0;
+        gap: 40px;
+    }
+
+    .right_header.active {
+        right: 0;
+    }
+
+    .header_list {
+        flex-direction: column;
+        align-items: center;
+        padding-right: 0;
+        gap: 40px;
+    }
+
+    .list_li {
+        font-size: 32px;
+    }
+
+    /*Header */
+    .header {
+        background-image: url(../img/Start\ screen.png);
+        min-height: 823px;
+        background-position: center;
+    }
+
+    .header-top {
+        padding: 30px 10px;
+    }
+
+    .header_container {
+        margin-top: 60px;
+        margin-left: 0;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    .title_heador {
+        width: 100%;
+        font-size: 25px;
+        line-height: 130%;
+    }
+
+    .header_info {
+        width: 100%;
+        padding: 20px 0 40px 0;
+    }
+
+    /* About (Собака НАД текстом) */
+    .about_myself {
+        flex-direction: column;
+        height: auto;
+        padding: 42px 10px;
+    }
+
+    .img_dog_main {
+        margin-right: 0;
+        margin-bottom: 30px;
+        order: -1; /* Картинка вверх */
+    }
+
+    .img_dog_main img {
+        width: 260px;
+    }
+
+    .title_about_myself {
+        width: 100%;
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .info_one, .info_two {
+        width: 100%;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .cards_animals {
+        padding-bottom: 42px;
+    }
+
+    .title_animals {
+        width: 100%;
+        font-size: 25px;
+        padding: 42px 0;
+    }
+
+    .slider-main-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .slider-window {
+        width: 270px;
+        order: -1; /* Карточка первая */
+    }
+
+    .container_card {
+        gap: 0;
+    }
+
+    /* Контейнер для стрелок (чтобы стояли в ряд под картой) */
+    .slider-btns-row {
+        display: flex;
+        gap: 80px;
+    }
+
+    /* Donation */
+    .donation {
+        width: 100%;
+        flex-direction: column;
+        padding: 42px 10px;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .title_donation {
+        width: 100%;
+        font-size: 25px;
+    }
+
+    .donation_card {
+        width: 281px;
+        margin: 0 auto;
+    }
+
+    /*Footer */
+    .footer-block {
+        flex-direction: column;
+        padding: 40px 10px 0 10px;
+        height: auto;
+        gap: 40px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .title_footer {
+        width: 100%;
+        font-size: 25px;
+    }
+
+    .footer_flex {
+        justify-content: center;
+    }
+}
